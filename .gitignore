@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Data + model artifacts (reproducible via training; kept out of git)
+data/
+artifacts/
+*.keras
+*.tflite
+
+# Keep results + figures that the README references
+!results/
+!assets/
+
+.DS_Store
